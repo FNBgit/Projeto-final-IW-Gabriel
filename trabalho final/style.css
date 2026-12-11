@@ -1,0 +1,300 @@
+
+.boas-vindas {
+    width: 100%;
+  position: center;
+  margin-left: 5%;
+  margin-top: 10px;
+  white-space: nowrap;
+  z-index: 3;
+}
+header{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  background-color:  #4a90c2;
+}
+ ul{
+        display: flex;
+        gap: 20px;
+        background-color: #168cff;
+        list-style-type: none;
+        padding: 6px;
+        border-radius: 10px;
+        
+    }
+
+nav {
+    margin-right: 10%;
+}
+h1{
+   color: aliceblue;
+}
+.abertura{
+    color: #4a90c2;
+    font-size: 50px;
+    
+}
+button{
+    background-color: #4a90c2;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+h3{
+      font-size: 30px;
+}
+.card{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: flex-start;
+}
+.galeria{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  margin: 20px;
+}
+.exame{
+    border-radius: 20px;
+   width: 90%;
+}
+.consulta{
+     border-radius: 20px;
+   width: 90%;
+   position: relative;
+}
+.raio{
+     border-radius: 20px;
+   width: 90%;
+}
+.ultrassom{
+    border-radius: 20px;
+   width: 90%;
+}
+.ressonancia{
+  border-radius: 20px;
+   width: 90%;
+
+} 
+   
+.formulario{
+  width: 400px;
+  margin: 50px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+.formulario h2{
+  text-align: center;
+  color: #2588bd;
+}
+.formulario p{
+  text-align: center;
+  color: gray;
+}
+.formulario form{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.formulario label{
+  font-weight: bold;
+}
+.formulario input
+.formulario select{
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.formulario button, #botao-agendar {
+  padding: 16px;
+  background: #2588bd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.formulario button:hover, #botao-agendar:hover {
+  background: #176b99;
+}
+
+.final{
+ font-size: 50px;
+ margin-top: 20%;
+}
+.final2{
+  font-size: 23px;
+  color: #ccc;
+}
+.imagemfinal{
+position: relative;
+top: 200px
+}
+.urina{
+   border-radius: 20px;
+   width: 90%;
+}
+.glicemia{
+  border-radius: 20px;
+   width: 90%;
+}
+.colesterol{
+border-radius: 20px;
+   width: 90%;
+}
+.gravidez{
+  border-radius: 20px;
+   width: 90%;
+}
+.hemo{
+  border-radius: 20px;
+   width: 90%;
+}
+.d{
+  border-radius: 20px;
+   width: 90%;
+}
+.tri{
+   border-radius: 20px;
+   width: 90%;
+}
+.eletro{
+  border-radius: 20px;
+   width: 90%;
+}
+.radio{
+   border-radius: 20px;
+   width: 90%;
+}
+.hiv{
+    border-radius: 20px;
+   width: 90%;
+}
+.cre{
+   border-radius: 20px;
+   width: 90%;
+}
+.abd{
+  border-radius: 20px;
+   width: 90%;
+}
+.tomo{
+   border-radius: 20px;
+   width: 90%;
+}
+.espi{
+   border-radius: 20px;
+   width: 90%;
+}
+.uru{
+border-radius: 20px;
+   width: 90%;
+}
+.ava{
+  border-radius: 20px;
+   width: 90%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-image: url("fundo-medico.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #00132e;
+    font-family: Arial, sans-serif;
+    color: rgb(214, 1, 1);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 50px;
+    background: #000c23d9;
+    border-bottom: 2px solid #168cff;
+}
+
+.boas-vindas {
+    font-size: 30px;
+    color: #38aaff;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+nav li {
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.principal {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+}
+
+.conteudo {
+    width: 60%;
+    text-align: center;
+}
+
+.abertura {
+    font-size: 65px;
+    color: rgb(221, 0, 0);
+    margin-bottom: 25px;
+}
+
+.conteudo h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.conteudo p {
+    font-size: 21px;
+    margin-bottom: 40px;
+}
+
+button {
+    background: #087de8;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 20px 65px;
+    border-radius: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #35a5ff;
+}
+
+@media (max-width: 700px) {
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+    }
+
+    nav {
+      z-index: 3;
+    }
+}
